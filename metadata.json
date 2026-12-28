@@ -1,0 +1,6 @@
+{
+  "name": "DonorCircle",
+  "description": "Community Donation Camp Management System — Every Donation Creates Hope.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
