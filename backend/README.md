@@ -4,3 +4,4 @@
 - Step 5 (backend/database): backend module update
 - Step 6 (backend/database): backend module update
 - Step 7 (backend/database): backend module update
+- Step 8 (backend/database): backend module update
