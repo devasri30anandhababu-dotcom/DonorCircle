@@ -97,11 +97,20 @@ Configure via `.env` (see `.env.example`):
 
 ---
 
+## UI Theme (Dark Blood Red & Pink)
+
+DonorCircle uses a cohesive dark blood red and pink palette defined in `src/index.css` and applied across the public site, auth pages, and all three dashboards:
+
+- **Dark Blood Red:** `#3B0712`, `#4A0815`, `#7A0C18` (hover `#520710` / `#2B040D`)
+- **Pink Surfaces & Accents:** `#FFF0F3` canvas, `#FFE4EC` highlight tint, `#F4C8D6` / `#F9B8CB` borders, `#EC4899` / `#FF6B9A` / `#D6336C` accents
+
+---
+
 ## Local Setup (Windows PowerShell)
 
 ```powershell
-# 1. Install dependencies
-npm install
+# 1. Install dependencies (use --legacy-peer-deps if npm hits an esbuild/vite 8 peer conflict)
+npm install --legacy-peer-deps
 
 # 2. Create your local environment file
 Copy-Item .env.example .env
@@ -109,6 +118,8 @@ Copy-Item .env.example .env
 # 3. Start DonorCircle (Frontend + Express API + SQLite DB)
 npm run dev
 ```
+
+Open `http://localhost:3000` in your browser.
 
 To import the relational schema into **MySQL 8 / MySQL Workbench**:
 
