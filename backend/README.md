@@ -21,3 +21,5 @@
 - Step 23 (backend/security): backend module update
 - Step 24 (backend/security): backend module update
 - Step 25 (backend/security): backend module update
+- Step 27 (backend/api): backend module update
+- Step 28 (backend/api): backend module update
