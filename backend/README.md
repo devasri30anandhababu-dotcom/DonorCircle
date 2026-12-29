@@ -33,3 +33,4 @@
 - Step 36 (backend/api): backend module update
 - Step 37 (backend/api): backend module update
 - Step 38 (backend/config): backend module update
+- Step 39 (backend/config): backend module update
