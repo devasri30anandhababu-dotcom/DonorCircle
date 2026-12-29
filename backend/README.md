@@ -41,3 +41,4 @@
 - Step 44 (backend/config): backend module update
 - Step 45 (backend/config): backend module update
 - Step 46 (backend/config): backend module update
+- Step 47 (backend/config): backend module update
